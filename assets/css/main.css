@@ -153,3 +153,21 @@ h2 {
     margin: 10px;
     color: white;
 }
+
+/* webring (in postamble): left edge lines up with the fixed footer, bottom margin keeps it clear of it */
+.webring {
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto 60px auto;
+    padding: 0;
+    font-size: 16px;
+}
+
+.webring::part(link) {
+    color: #aaaaff;
+}
+
+.webring::part(link):hover {
+    color: #5555cc;
+    transition: .4s;
+}
