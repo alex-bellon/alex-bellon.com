@@ -153,3 +153,21 @@ h2 {
     margin: 10px;
     color: white;
 }
+
+.webring {
+	/* placed in postamble with left edge lined up with the footer */
+	width: 80%;
+    max-width: 900px;
+    margin: 40px auto 60px auto;
+    padding: 0;
+    font-size: 16px;
+}
+
+.webring::part(link) {
+    color: #aaaaff;
+}
+
+.webring::part(link):hover {
+    color: #5555cc;
+    transition: .4s;
+}

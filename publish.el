@@ -2,13 +2,15 @@
 (require 'ox-publish)
 
 (defvar website-html-head
-"<link rel='stylesheet' type='text/css' href='assets/css/common.css'>
+"<link rel='stylesheet' type='text/css' href='https://ring.loga.nz/fairy-ring.css'>
+<link rel='stylesheet' type='text/css' href='assets/css/common.css'>
 <link rel='stylesheet' type='text/css' href='assets/css/main.css'>
 <link rel='icon' type='image/png' href='./images/art/personal_logo.png'>
 <meta name='viewport' content='width=device-width, initial-scale=.5'>
 <meta charset='utf-8'/>
 <base target='_blank'/>
-<script src='assets/js/vim.js'></script>")
+<script src='assets/js/vim.js'></script>
+<script type='module' src='https://cdn.jsdelivr.net/npm/fairy-ring@0.2/dist/standalone.js'></script>")
 
 (defvar blog-html-head
 "<link rel='stylesheet' type='text/css' href='../assets/css/common.css'>
@@ -56,7 +58,8 @@
 <h1 style='margin-top: 60px;'>%t</h1></div>")
 
 (defvar website-html-postamble
-"<div>
+"<fairy-ring class='wip-ring webring' config-url='https://ring.loga.nz/fairy-ring.toml'></fairy-ring>
+<div>
     <ul class='footer banner' style='margin-top:0px; margin-bottom:0px;'>
         <span class='footer-container'>
             <span>
